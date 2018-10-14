@@ -1,3 +1,11 @@
+## 追記
+
+どうもL1にはECCをつけないのが一般的？ Parityチェックだけをして、エラーを検出、問題があったらL2を使って正しいデータを持ってくる、
+EDC/ECCという方法が使われるらしい。その際、L1からL2、メモリはWrite throughとなる。
+BlueGene/Lでは、このWrite throughが遅かったので、デフォルトでオフっていた可能性？
+
+## 記事下書き用
+
 SC07におけるGordon Bell PrizeのWinnerはLivermore Teamの625億粒子の分子動力学計算であった。
 
 * プレスリリース
